@@ -1,0 +1,5 @@
+Model,Accuracy
+Gradient Boosting,73.96
+Logistic Regression,72.4
+SVM,72.92
+KNN,65.62

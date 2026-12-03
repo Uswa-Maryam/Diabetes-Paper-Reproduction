@@ -1,0 +1,5 @@
+Model,Selected Features
+Gradient Boosting,"Pregnancies, Glucose, BloodPressure, SkinThickness, Insulin, BMI, Age"
+Logistic Regression,"Pregnancies, Glucose, BloodPressure, SkinThickness, Insulin, BMI, DiabetesPedigreeFunction, Age"
+SVM,"Pregnancies, Glucose, SkinThickness, Insulin, BMI, Age"
+KNN,"Pregnancies, Glucose, BloodPressure, SkinThickness, Insulin, BMI, DiabetesPedigreeFunction, Age"

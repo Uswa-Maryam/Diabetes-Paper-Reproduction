@@ -1,0 +1,5 @@
+Model,Best CV Accuracy,Test Accuracy
+Gradient Boosting,78.13,73.44
+Logistic Regression,77.79,72.92
+SVM,78.3,71.35
+KNN,77.96,71.88

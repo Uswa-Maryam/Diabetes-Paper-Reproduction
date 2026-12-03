@@ -1,0 +1,5 @@
+Model,Best Parameters
+Gradient Boosting,"{'model__learning_rate': 0.05, 'model__max_depth': 1, 'model__n_estimators': 150, 'selector__k': 7}"
+Logistic Regression,"{'model__C': 1, 'selector__k': 8}"
+SVM,"{'model__C': 1, 'model__kernel': 'linear', 'selector__k': 6}"
+KNN,"{'model__n_neighbors': 15, 'model__weights': 'distance', 'selector__k': 8}"
