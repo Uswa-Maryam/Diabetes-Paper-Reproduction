@@ -21,12 +21,14 @@ from sklearn.pipeline import Pipeline
 
 from sklearn.metrics import accuracy_score
 
+from metrics import extra_metrics
+
 
 # 1. Project folders
 BASE_DIR = Path(__file__).resolve().parents[1]
 
-DATASET_PATH = BASE_DIR / "dataset" / "diabetes.csv"
-RESULTS_DIR = BASE_DIR / "results"
+DATASET_PATH = BASE_DIR / "Dataset" / "diabetes.csv"
+RESULTS_DIR = BASE_DIR / "Results"
 
 RESULTS_DIR.mkdir(exist_ok=True)
 
@@ -55,13 +57,12 @@ for column in zero_columns:
     X[column] = X[column].replace(0, np.nan)
 
 
-# 5. Split dataset (same split as A and B)
+# 5. Split dataset (same split as the baseline and B)
 X_train, X_test, y_train, y_test = train_test_split(
     X,
     y,
     test_size=0.25,
-    random_state=42,
-    stratify=y
+    random_state=42
 )
 
 print("Training records:", len(X_train))
@@ -176,7 +177,8 @@ for model_name, (pipeline, parameter_grid) in searches.items():
     results.append({
         "Model": model_name,
         "Best CV Accuracy": round(grid_search.best_score_ * 100, 2),
-        "Test Accuracy": round(accuracy * 100, 2)
+        "Test Accuracy": round(accuracy * 100, 2),
+        **extra_metrics(y_test, y_pred)
     })
 
     best_parameters.append({

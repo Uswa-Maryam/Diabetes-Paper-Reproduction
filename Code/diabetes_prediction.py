@@ -13,12 +13,14 @@ from sklearn.svm import SVC
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.metrics import accuracy_score
 
+from metrics import extra_metrics
+
 
 # 1. Set project folders
 BASE_DIR = Path(__file__).resolve().parents[1]
 
-DATASET_PATH = BASE_DIR / "dataset" / "diabetes.csv"
-RESULTS_DIR = BASE_DIR / "results"
+DATASET_PATH = BASE_DIR / "Dataset" / "diabetes.csv"
+RESULTS_DIR = BASE_DIR / "Results"
 
 RESULTS_DIR.mkdir(exist_ok=True)
 
@@ -114,7 +116,8 @@ for model_name, model in models.items():
     # Save model accuracy
     results.append({
         "Model": model_name,
-        "Accuracy": round(accuracy * 100, 2)
+        "Accuracy": round(accuracy * 100, 2),
+        **extra_metrics(y_test, y_pred)
     })
 
     # Save predictions
@@ -125,7 +128,7 @@ for model_name, model in models.items():
 results_df = pd.DataFrame(results)
 
 print("\n========== MODEL ACCURACY RESULTS ==========")
-print(results_df)
+print(results_df.to_string(index=False))
 
 
 # 8. Save accuracy results
