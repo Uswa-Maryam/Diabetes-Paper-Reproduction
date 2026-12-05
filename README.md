@@ -26,8 +26,12 @@ Python
 ## How to Run
 
 1. Install the required libraries.
-2. Place diabetes.csv inside the dataset folder.
+2. Place diabetes.csv inside the Dataset folder.
 3. Open the project in VS Code.
-4. Run the Python file:
+4. Run the Python files:
 
-python code/diabetes_prediction.py
+python Code/eda.py
+python Code/diabetes_prediction.py
+python Code/experiment_b.py
+python Code/experiment_c.py
+python Code/experiment_d.py

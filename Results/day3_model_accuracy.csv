@@ -1,5 +1,5 @@
-Model,Accuracy
-Gradient Boosting,73.96
-Logistic Regression,72.4
-SVM,72.92
-KNN,65.62
+Model,Accuracy,Precision,Recall,F1-score,TN,FP,FN,TP
+Gradient Boosting,73.96,62.34,69.57,65.75,94,29,21,48
+Logistic Regression,72.4,61.11,63.77,62.41,95,28,25,44
+SVM,72.92,66.67,49.28,56.67,106,17,35,34
+KNN,65.62,52.05,55.07,53.52,88,35,31,38
