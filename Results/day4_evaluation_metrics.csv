@@ -1,0 +1,5 @@
+Model,Accuracy (%),Precision,Recall,F1-score
+Gradient Boosting,73.44,0.6667,0.4776,0.5565
+Logistic Regression,72.92,0.6364,0.5224,0.5738
+SVM,71.35,0.6154,0.4776,0.5378
+KNN,71.88,0.6182,0.5075,0.5574

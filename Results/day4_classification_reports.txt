@@ -1,0 +1,51 @@
+
+Gradient Boosting
+----------------------------------------
+              precision    recall  f1-score   support
+
+ No Diabetes       0.76      0.87      0.81       125
+    Diabetes       0.67      0.48      0.56        67
+
+    accuracy                           0.73       192
+   macro avg       0.71      0.67      0.68       192
+weighted avg       0.73      0.73      0.72       192
+
+
+
+Logistic Regression
+----------------------------------------
+              precision    recall  f1-score   support
+
+ No Diabetes       0.77      0.84      0.80       125
+    Diabetes       0.64      0.52      0.57        67
+
+    accuracy                           0.73       192
+   macro avg       0.70      0.68      0.69       192
+weighted avg       0.72      0.73      0.72       192
+
+
+
+SVM
+----------------------------------------
+              precision    recall  f1-score   support
+
+ No Diabetes       0.75      0.84      0.79       125
+    Diabetes       0.62      0.48      0.54        67
+
+    accuracy                           0.71       192
+   macro avg       0.68      0.66      0.67       192
+weighted avg       0.70      0.71      0.70       192
+
+
+
+KNN
+----------------------------------------
+              precision    recall  f1-score   support
+
+ No Diabetes       0.76      0.83      0.79       125
+    Diabetes       0.62      0.51      0.56        67
+
+    accuracy                           0.72       192
+   macro avg       0.69      0.67      0.68       192
+weighted avg       0.71      0.72      0.71       192
+
