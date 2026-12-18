@@ -1,0 +1,8 @@
+Model,Setup,Accuracy,Precision,Recall,F1-score,Recall std
+Logistic Regression,default,76.9,72.31,55.45,62.51,6.53
+Logistic Regression,balanced,75.18,62.97,71.78,66.88,6.27
+Logistic Regression,tuned threshold,72.16,57.53,79.84,66.63,7.86
+Gradient Boosting,default,75.83,67.97,58.8,62.83,6.4
+Gradient Boosting,tuned threshold,74.61,60.74,79.55,68.56,8.51
+SVM (linear),default,76.51,71.63,54.62,61.77,6.51
+SVM (linear),balanced,75.54,63.66,71.41,67.14,5.38

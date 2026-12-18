@@ -1,0 +1,5 @@
+Model,Mean,Std,Min,Max,Share_ge_80
+Gradient Boosting,75.61,2.67,68.23,83.33,5.0
+KNN,71.73,2.79,63.54,81.77,0.67
+Logistic Regression,77.25,2.66,71.35,86.98,13.33
+SVM,75.71,2.55,69.27,82.81,5.33

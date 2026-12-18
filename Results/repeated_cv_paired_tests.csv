@@ -1,0 +1,23 @@
+Setup,Model A,Model B,Mean diff A-B (pp),t,p-value,Significant (p<0.05)
+"paper-style (raw, default)",Gradient Boosting,Logistic Regression,-0.87,-0.63,0.537,False
+"paper-style (raw, default)",Gradient Boosting,SVM,0.56,0.33,0.747,False
+"paper-style (raw, default)",Gradient Boosting,KNN,5.12,2.83,0.013,True
+"paper-style (raw, default)",Logistic Regression,SVM,1.43,1.08,0.297,False
+"paper-style (raw, default)",Logistic Regression,KNN,5.99,3.32,0.005,True
+"paper-style (raw, default)",SVM,KNN,4.56,2.49,0.026,True
+"preprocessed, default",Gradient Boosting,Logistic Regression,-0.48,-0.36,0.722,False
+"preprocessed, default",Gradient Boosting,SVM,0.26,0.2,0.842,False
+"preprocessed, default",Gradient Boosting,KNN,3.17,1.57,0.139,False
+"preprocessed, default",Gradient Boosting,Random Forest,-0.56,-0.48,0.637,False
+"preprocessed, default",Logistic Regression,SVM,0.74,0.69,0.503,False
+"preprocessed, default",Logistic Regression,KNN,3.65,2.28,0.039,True
+"preprocessed, default",Logistic Regression,Random Forest,-0.09,-0.06,0.953,False
+"preprocessed, default",SVM,KNN,2.91,1.78,0.096,False
+"preprocessed, default",SVM,Random Forest,-0.82,-0.71,0.489,False
+"preprocessed, default",KNN,Random Forest,-3.73,-2.15,0.05,True
+tuned (nested CV),Gradient Boosting,Logistic Regression,-0.78,-0.54,0.594,False
+tuned (nested CV),Gradient Boosting,SVM,-0.52,-0.37,0.719,False
+tuned (nested CV),Gradient Boosting,KNN,0.95,0.55,0.589,False
+tuned (nested CV),Logistic Regression,SVM,0.26,0.46,0.653,False
+tuned (nested CV),Logistic Regression,KNN,1.74,1.35,0.199,False
+tuned (nested CV),SVM,KNN,1.48,1.19,0.255,False

@@ -1,0 +1,14 @@
+Model,Setup,Mean Accuracy,Std (across folds),95% CI of mean (corrected)
+Gradient Boosting,"paper-style (raw, default)",76.04,2.14,2.58
+Logistic Regression,"paper-style (raw, default)",76.91,2.94,3.55
+SVM,"paper-style (raw, default)",75.48,2.6,3.13
+KNN,"paper-style (raw, default)",70.92,3.8,4.58
+Gradient Boosting,"preprocessed, default",76.04,2.65,3.2
+Logistic Regression,"preprocessed, default",76.52,3.19,3.85
+SVM,"preprocessed, default",75.78,2.51,3.03
+KNN,"preprocessed, default",72.87,4.41,5.32
+Random Forest,"preprocessed, default",76.6,2.49,3.01
+Gradient Boosting,tuned (nested CV),75.82,2.51,3.03
+Logistic Regression,tuned (nested CV),76.61,2.98,3.59
+SVM,tuned (nested CV),76.35,3.02,3.64
+KNN,tuned (nested CV),74.87,2.93,3.53

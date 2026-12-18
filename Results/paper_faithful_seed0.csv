@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1-score,TN,FP,FN,TP,Paper Accuracy,Paper Precision,Paper Recall,Paper F1,Accuracy Difference (pp)
+Gradient Boosting,80.73,74.51,61.29,67.26,117,13,24,38,81.25,76.0,62.9,69.64,-0.52
+Logistic Regression,80.21,75.0,58.06,65.45,118,12,26,36,80.73,76.6,58.06,66.05,-0.52
+SVM,77.08,72.5,46.77,56.86,119,11,33,29,80.21,74.0,59.68,66.07,-3.13
+KNN,75.52,63.16,58.06,60.5,109,21,26,36,78.13,72.73,51.61,60.38,-2.61

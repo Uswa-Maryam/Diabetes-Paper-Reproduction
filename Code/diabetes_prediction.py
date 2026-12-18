@@ -55,7 +55,8 @@ X_train, X_test, y_train, y_test = train_test_split(
     X,
     y,
     test_size=0.25,
-    random_state=42
+    random_state=42,
+    stratify=y   # keep the 65/35 class ratio in both sets
 )
 print("\nTraining data distribution:")
 print(y_train.value_counts())
@@ -65,18 +66,6 @@ print(y_test.value_counts())
 
 print("\nTraining data shape:", X_train.shape)
 print("Testing data shape:", X_test.shape)
-
-print("\nFeatures used:")
-print(list(X.columns))
-
-print("\nTraining records:", len(X_train))
-print("Testing records:", len(X_test))
-
-print("\nTraining data distribution:")
-print(y_train.value_counts())
-
-print("\nTesting data distribution:")
-print(y_test.value_counts())
 
 print("\nFeatures used:")
 print(list(X.columns))

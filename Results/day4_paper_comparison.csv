@@ -1,5 +1,5 @@
-Model,Accuracy (%),Precision,Recall,F1-score,Paper Accuracy (%),Paper Precision,Paper Recall,Paper F1-score,Accuracy Difference (percentage points)
-Gradient Boosting,73.44,0.6667,0.4776,0.5565,81.25,0.76,0.629,0.6964,-7.81
-Logistic Regression,72.92,0.6364,0.5224,0.5738,80.73,0.766,0.5806,0.6605,-7.81
-SVM,71.35,0.6154,0.4776,0.5378,80.21,0.74,0.5968,0.6607,-8.86
-KNN,71.88,0.6182,0.5075,0.5574,78.13,0.7273,0.5161,0.6038,-6.25
+Model,Accuracy,Precision,Recall,F1-score,TN,FP,FN,TP,Paper Accuracy,Paper Precision,Paper Recall,Paper F1,Accuracy Difference (pp)
+Gradient Boosting,73.44,66.67,47.76,55.65,109,16,35,32,81.25,76.0,62.9,69.64,-7.81
+Logistic Regression,72.92,63.64,52.24,57.38,105,20,32,35,80.73,76.6,58.06,66.05,-7.81
+SVM,71.35,61.54,47.76,53.78,105,20,35,32,80.21,74.0,59.68,66.07,-8.86
+KNN,71.88,61.82,50.75,55.74,104,21,33,34,78.13,72.73,51.61,60.38,-6.25
