@@ -127,14 +127,6 @@ results_df.to_csv(
 )
 
 
-# 9. Save model predictions
-predictions.to_csv(
-    RESULTS_DIR / "day3_predictions.csv",
-    index=False
-)
-
-
 print("\n===================================")
 print("Accuracy results saved in results folder.")
-print("Predictions saved in results folder.")
 print("===================================")

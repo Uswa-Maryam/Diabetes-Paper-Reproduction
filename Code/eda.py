@@ -47,7 +47,6 @@ save("outcome_distribution.png")
 zero_columns = ["Glucose", "BloodPressure", "SkinThickness", "Insulin", "BMI"]
 processed = df.copy()
 processed[zero_columns] = processed[zero_columns].replace(0, np.nan)
-processed.to_csv(RESULTS_DIR / "processed_diabetes.csv", index=False)
 
 print("Missing values after processing:")
 print(processed[zero_columns].isna().sum())

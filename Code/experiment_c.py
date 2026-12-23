@@ -158,10 +158,5 @@ parameters_df.to_csv(
     index=False
 )
 
-predictions.to_csv(
-    RESULTS_DIR / "experiment_c_predictions.csv",
-    index=False
-)
-
 print("\nExperiment C completed successfully.")
 print("Results saved in the results folder.")

@@ -236,10 +236,6 @@ features_df.to_csv(
     index=False
 )
 
-predictions.to_csv(
-    RESULTS_DIR / "experiment_d_predictions.csv",
-    index=False
-)
 
 
 print("\nExperiment D completed successfully.")
